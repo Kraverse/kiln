@@ -63,14 +63,15 @@ kiln/
 
 ## Development status
 
-**Status: Initial setup.** Product scope and the first architecture have been outlined. Implementation has not started.
+**Status: Foundation in progress.** The initial FastAPI service, PostgreSQL service, and Docker Compose development environment are committed. Runtime verification is the next step.
 
 ### First milestones
 
-- [ ] Establish repository conventions and architecture decisions.
-- [ ] Create a reproducible local environment with Docker Compose.
-- [ ] Start PostgreSQL with persistent local storage and health checks.
-- [ ] Implement the first FastAPI health endpoint.
+- [x] Establish repository conventions and initial architecture.
+- [x] Create a reproducible local environment with Docker Compose.
+- [x] Configure PostgreSQL with persistent local storage and health checks.
+- [x] Implement FastAPI liveness (`/health`) and database readiness (`/ready`) endpoints.
+- [ ] Verify the stack locally with Docker Desktop.
 - [ ] Define ingestion metadata and workspace boundaries.
 - [ ] Build and test the Bronze → Silver → Gold data path.
 
